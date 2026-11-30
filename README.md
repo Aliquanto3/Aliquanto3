@@ -16,7 +16,7 @@ I build AI tools that run on ordinary machines, measure what they are really wor
 
 | Project | Status | Description |
 | --- | --- | --- |
-| [Agent Cost Kit](https://github.com/Aliquanto3/agent-cost-kit) | 🟢 Deployed · v0.22.2 | Claude Code plugin for developing with agents without blowing up the bill: role-routed agents, quick end-of-story check, real cost measurement from local transcripts. |
+| [Agent Cost Kit](https://github.com/Aliquanto3/agent-cost-kit) | 🟢 Deployed · v0.23.2 | Claude Code plugin for developing with agents without blowing up the bill: role-routed agents, quick end-of-story check, real cost measurement from local transcripts. |
 | [Claude Code Mods](https://github.com/Aliquanto3/claude-code-mods) | 🟢 Deployed · v1.0.1 | Mods for the Claude Code interface, installed with one line: diff-replie folds file diffs and shell output into one line and groups consecutive calls of the same kind, keeping the full detail one command away. |
 | [Generic Design System](https://github.com/Aliquanto3/charte-generique) | 🟢 Deployed · v1.0.0 | Dark-first design system shipped as a Claude Code plugin: DTCG tokens, theme files for web, Streamlit, Python charts, Office and mermaid, accessibility checks (contrast, colour blindness), and a skill that audits a repository and migrates it to the system. |
 | [HarnessLab](https://github.com/Aliquanto3/harness-lab) | 🟢 Deployed · v2.1.1 | Teaching demonstrator that shows, building block by building block, what an agentic harness adds to a bare LLM (reasoning, memory, tools, RAG, MCP, skills, hooks, sub-agents). Runs locally on CPU; French, English and German interface. |
@@ -56,7 +56,7 @@ Je construis des outils d'IA qui tournent sur des machines ordinaires, je mesure
 
 | Projet | État | Description |
 | --- | --- | --- |
-| [Agent Cost Kit](https://github.com/Aliquanto3/agent-cost-kit) | 🟢 Déployé · v0.22.2 | Plugin Claude Code pour développer par agents sans faire exploser la facture : agents routés par rôle, contrôle rapide, mesure du coût réel depuis les transcriptions. |
+| [Agent Cost Kit](https://github.com/Aliquanto3/agent-cost-kit) | 🟢 Déployé · v0.23.2 | Plugin Claude Code pour développer par agents sans faire exploser la facture : agents routés par rôle, contrôle rapide, mesure du coût réel depuis les transcriptions. |
 | [Charte générique](https://github.com/Aliquanto3/charte-generique) | 🟢 Déployé · v1.0.0 | Generic dark-first design system: DTCG tokens, theme files (CSS, Python, Streamlit, Office, mermaid) and accessibility checks, as a Claude Code plugin. |
 | [Claude Code Mods](https://github.com/Aliquanto3/claude-code-mods) | 🟢 Déployé · v1.0.1 | Mods pour l'interface de Claude Code, installables en une ligne |
 | [HarnessLab](https://github.com/Aliquanto3/harness-lab) | 🟢 Déployé · v2.1.1 | Démonstrateur pédagogique qui montre, brique par brique, ce qu'un harnais agentique ajoute à un LLM nu (raisonnement, mémoire, outils, RAG, MCP, skills, hooks, sous-agents). Local, sur CPU ; interface en français, anglais et allemand. |
