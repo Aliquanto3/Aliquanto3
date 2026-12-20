@@ -20,6 +20,10 @@
       "name": "HarnessLab",
       "en": "Teaching demonstrator that shows, building block by building block, what an agentic harness adds to a bare LLM (reasoning, memory, tools, RAG, MCP, skills, hooks, sub-agents). Runs locally on CPU; French, English and German interface."
     },
+    "harness-lab-deepagents": {
+      "name": "HarnessLab Deep Agents",
+      "en": "HarnessLab's building blocks (memory, tools, MCP, skills, hooks, sub-agents, context, cache) rebuilt by hand with LangChain, Deep Agents and LangSmith, across the whole agent lifecycle: build, test, deploy and monitor."
+    },
     "frugal-ai-workbench": {
       "name": "Frugal AI Workbench",
       "en": "Local and responsible AI workbench: small language model (SLM) demo, advanced RAG and autonomous agents, with Green IT impact measurement (CodeCarbon)."
